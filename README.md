@@ -54,9 +54,6 @@ A Word version of the statement sits one level up at `Objects_on_a_Desk_Artist_S
   - Wendy Red Star, <https://wendyredstar.com> (Apsáalooke, archives and maps)
 - A button opens the artist and research statement in a dialog. "Start over" returns to the desk.
 
-## Editing copy
-
-All words live in `assets/data.js` inside `window.PROJECT_DATA`. Change a string there and reload. `copy-deck.md` mirrors the same text for submission or review.
 
 ## Notes on the images
 
@@ -73,10 +70,3 @@ All words live in `assets/data.js` inside `window.PROJECT_DATA`. Change a string
 - Residential schools and the use of the Bible as a tool of erasure
 - Survivance and Cannupa Hanska Luger's Mirror Shield Project
 
-## Copy rules used throughout
-
-- No references to a class.
-- No em dashes and no semicolons.
-- Short sentences, each with a clear subject.
-- Each object explanation is one paragraph. Word counts: 144, 156, 99, 99, 137. Item 2 includes the added passage on regalia and the "We're a Culture, Not a Costume" campaign.
-- Statement is 406 words.
